@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Visit The Vijay Digital Library in Rauza, Alampatti, Ghazipur. Open 24 hours, seven days a week.">
+<meta name="theme-color" content="#090914">
+<title>The Vijay Digital Library | Study Beyond Limits</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#090914;color:white;font-family:Inter,sans-serif;overflow-x:hidden}
+:root{--purple:#9b6cff;--blue:#45b5ff;--muted:#aaa9bd}
+a{text-decoration:none;color:inherit}
+
+nav{
+height:78px;padding:0 8%;display:flex;align-items:center;
+justify-content:space-between;border-bottom:1px solid #ffffff18;
+position:sticky;top:0;background:#090914ed;backdrop-filter:blur(15px);z-index:10
+}
+.logo{font-family:"Space Grotesk";font-weight:700;font-size:19px}
+.logo span{color:var(--purple)}
+.navlinks{display:flex;gap:27px;color:#c5c3d5;font-size:13px}
+.navlinks a:hover{color:var(--blue)}
+.navbtn,.primary{
+padding:13px 21px;border-radius:9px;
+background:linear-gradient(110deg,var(--purple),var(--blue));
+color:white;font-weight:700;font-size:13px;display:inline-block;transition:.3s
+}
+.navbtn:hover,.primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px #805dff55}
+
+.hero{
+min-height:690px;padding:110px 8%;display:flex;align-items:center;
+position:relative;overflow:hidden;
+background:
+linear-gradient(90deg,#090914f5 0%,#090914d9 50%,#09091460 100%),
+url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=2000&q=85")
+center/cover no-repeat;
+}
+.glow{position:absolute;width:400px;height:400px;border-radius:50%;filter:blur(120px);opacity:.22}
+.glow.one{background:#873cff;top:5%;right:5%}
+.hero-content{position:relative;z-index:1;max-width:760px}
+.tag{
+display:inline-flex;gap:9px;align-items:center;
+border:1px solid #9b6cff55;background:#9b6cff22;
+color:#d0baff;border-radius:30px;padding:10px 15px;
+font-size:11px;letter-spacing:1.5px
+}
+.dot{width:7px;height:7px;background:#5cffb0;border-radius:50%;box-shadow:0 0 12px #5cffb0}
+h1{
+font-family:"Space Grotesk";font-size:clamp(45px,7vw,85px);
+line-height:1.04;letter-spacing:-4px;margin:28px 0
+}
+h1 span{
+background:linear-gradient(90deg,#b18aff,#51c6ff);
+-webkit-background-clip:text;color:transparent
+}
+.hero p{color:#c4c1d4;font-size:15px;line-height:1.9;max-width:570px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.secondary{
+padding:13px 22px;border:1px solid #ffffff45;border-radius:9px;
+font-weight:600;font-size:13px;transition:.3s
+}
+.secondary:hover{border-color:var(--blue);color:var(--blue)}
+.stats{
+display:flex;gap:55px;margin-top:65px;padding-top:30px;
+border-top:1px solid #ffffff30;flex-wrap:wrap
+}
+.stat strong{font-size:27px;font-family:"Space Grotesk";display:block}
+.stat small{color:#c1bdd0;font-size:11px;letter-spacing:1px}
+
+section{padding:90px 8%}
+.section-label{color:var(--blue);font-size:11px;letter-spacing:3px;font-weight:700}
+.section-title{font-family:"Space Grotesk";font-size:clamp(30px,4vw,48px);margin:14px 0 18px;letter-spacing:-1.5px}
+.section-desc{color:var(--muted);line-height:1.8;max-width:600px;font-size:14px}
+
+.about{
+background:linear-gradient(135deg,#111124,#11152a);
+border-top:1px solid #ffffff0d;border-bottom:1px solid #ffffff0d
+}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.about-panel{
+min-height:330px;border:1px solid #a879ff44;border-radius:22px;
+background:linear-gradient(#10102055,#10102055),
+url("https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=85") center/cover;
+display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden
+}
+.panel-text{
+position:absolute;bottom:20px;background:#090914bb;
+padding:12px 22px;border-radius:20px;font-size:12px;letter-spacing:2px
+}
+
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.feature{
+background:#111120;border:1px solid #ffffff12;padding:27px;
+border-radius:15px;transition:.3s
+}
+.feature:hover{transform:translateY(-6px);border-color:#9869ff88}
+.feature-icon{font-size:27px;margin-bottom:20px}
+.feature h3{font-size:16px;margin-bottom:10px}
+.feature p{font-size:12px;color:var(--muted);line-height:1.7}
+
+.hours{
+margin-top:45px;padding:32px;border-radius:18px;
+background:linear-gradient(110deg,#241548,#10223b);
+border:1px solid #9872ff44;display:flex;justify-content:space-between;
+align-items:center;gap:20px;flex-wrap:wrap
+}
+.hours h3{font-family:"Space Grotesk";font-size:25px}
+.hours p{color:#c3bdd8;font-size:13px;margin-top:8px}
+.open-pill{background:#123e31;color:#73f5b4;padding:11px 18px;border-radius:30px;font-size:12px;font-weight:700}
+
+.gallery{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:18px;margin-top:35px
+}
+.gallery-item{height:260px;border-radius:16px;overflow:hidden;position:relative}
+.gallery-item img{
+width:100%;height:100%;object-fit:cover;transition:transform .6s
+}
+.gallery-item:hover img{transform:scale(1.09)}
+.gallery-item::after{
+content:"";position:absolute;inset:45% 0 0;
+background:linear-gradient(transparent,#090914b8)
+}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;margin-top:35px}
+.contact-card{padding:28px;border:1px solid #ffffff17;border-radius:16px;background:#111120}
+.contact-card h3{font-size:17px;margin-bottom:15px}
+.contact-card p{font-size:13px;color:var(--muted);line-height:1.9}
+.map{width:100%;height:300px;border:0;border-radius:16px;filter:grayscale(.7) invert(.9) contrast(.85)}
+
+footer{
+border-top:1px solid #ffffff15;padding:30px 8%;
+display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
+color:#8e8ca3;font-size:12px
+}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s,transform .8s}
+.reveal.show{opacity:1;transform:translateY(0)}
+
+@media(max-width:800px){
+.navlinks{display:none}
+.hero{min-height:620px}
+.about-grid,.contact-grid{grid-template-columns:1fr}
+.features{grid-template-columns:1fr 1fr}
+.stats{gap:28px}
+.gallery{grid-template-columns:1fr 1fr}
+}
+@media(max-width:500px){
+nav{padding:0 5%;height:70px}
+.logo{font-size:14px}
+.navbtn{padding:11px 13px;font-size:11px}
+.hero,section{padding-left:6%;padding-right:6%}
+h1{letter-spacing:-2px}
+.features,.gallery{grid-template-columns:1fr}
+.gallery-item{height:230px}
+.stats{gap:22px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">THE VIJAY <span>DIGITAL LIBRARY</span></div>
+<div class="navlinks">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#facilities">Highlights</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+<a class="navbtn" href="tel:09125329379">Contact Us ↗</a>
+</nav>
+
+<header class="hero" id="home">
+<div class="glow one"></div>
+<div class="hero-content">
+<div class="tag"><span class="dot"></span> OPEN 24 HOURS · 7 DAYS A WEEK</div>
+<h1>Your Focus.<br>Your Future.<br><span>Your Space.</span></h1>
+<p>
+Welcome to The Vijay Digital Library. A place to give your goals
+attention and your learning journey a dedicated space.
+Make every study session count.
+</p>
+<div class="actions">
+<a href="tel:09125329379" class="primary">Get in Touch ↗</a>
+<a href="#about" class="secondary">Discover More ↓</a>
+</div>
+<div class="stats">
+<div class="stat"><strong>24/7</strong><small>OPEN ALL WEEK</small></div>
+<div class="stat"><strong>4</strong><small>GOOGLE REVIEWS</small></div>
+<div class="stat"><strong>100%</strong><small>FOCUS ON LEARNING</small></div>
+</div>
+</div>
+</header>
+
+<section class="about" id="about">
+<div class="about-grid">
+<div class="reveal">
+<div class="section-label">ABOUT THE LIBRARY</div>
+<h2 class="section-title">A space dedicated to your next chapter.</h2>
+<p class="section-desc">
+The Vijay Digital Library is located in Rauza, Alampatti,
+Ghazipur, Uttar Pradesh. Whether you prefer studying early
+in the morning or late at night, the library's listed
+opening hours are 24 hours every day.
+</p>
+</div>
+<div class="about-panel reveal">
+<div class="panel-text">LEARN · FOCUS · GROW</div>
+</div>
+</div>
+</section>
+
+<section id="facilities">
+<div class="reveal">
+<div class="section-label">LIBRARY INFORMATION</div>
+<h2 class="section-title">Everything starts with focus.</h2>
+<p class="section-desc">Find the essential information you need before visiting us.</p>
+</div>
+
+<div class="features">
+<div class="feature reveal">
+<div class="feature-icon">🕒</div>
+<h3>24/7 Availability</h3>
+<p>Listed as open around the clock, all seven days of the week.</p>
+</div>
+<div class="feature reveal">
+<div class="feature-icon">📍</div>
+<h3>Convenient Location</h3>
+<p>Located in Rauza, Alampatti, Ghazipur, Uttar Pradesh.</p>
+</div>
+<div class="feature reveal">
+<div class="feature-icon">📖</div>
+<h3>Study Space</h3>
+<p>A library destination for students and independent learners.</p>
+</div>
+</div>
+
+<div class="hours reveal">
+<div>
+<h3>Study on your schedule.</h3>
+<p>Monday to Sunday · Open 24 hours</p>
+</div>
+<div class="open-pill">● OPEN 24 HOURS</div>
+</div>
+</section>
+
+<section id="gallery" class="about">
+<div class="reveal">
+<div class="section-label">PHOTO GALLERY</div>
+<h2 class="section-title">A glimpse of the study world.</h2>
+<p class="section-desc">Explore an inspiring library atmosphere.</p>
+</div>
+
+<div class="gallery">
+<div class="gallery-item reveal">
+<img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=85" alt="Library bookshelves">
+</div>
+<div class="gallery-item reveal">
+<img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=85" alt="Library interior">
+</div>
+<div class="gallery-item reveal">
+<img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=900&q=85" alt="Books and reading space">
+</div>
+<div class="gallery-item reveal">
+<img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=900&q=85" alt="Reading and studying">
+</div>
+<div class="gallery-item reveal">
+<img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=85" alt="Books in a library">
+</div>
+<div class="gallery-item reveal">
+<img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=85" alt="Books and study desk">
+</div>
+</div>
+<p style="color:#9994ae;font-size:11px;margin-top:15px">
+Note: Gallery images are illustrative stock photos, not verified photos of this library.
+</p>
+</section>
+
+<section id="contact">
+<div class="section-label reveal">VISIT THE LIBRARY</div>
+<h2 class="section-title reveal">Your next study session starts here.</h2>
+<p class="section-desc reveal">Contact us or get directions to The Vijay Digital Library.</p>
+
+<div class="contact-grid">
+<div class="contact-card reveal">
+<h3>📍 Our Location</h3>
+<p>HHXM+4JP, Rauza, Alampatti,<br>
+Ghazipur, Uttar Pradesh 233002</p>
+<br>
+<h3>📞 Contact Number</h3>
+<p>091253 29379</p>
+<br>
+<a class="primary" href="tel:09125329379">Call the Library ↗</a>
+<a class="secondary" style="margin-left:8px"
+href="https://www.google.com/maps/search/?api=1&query=The+Vijay+Digital+Library+Rauza+Alampatti+Ghazipur">
+Get Directions ↗</a>
+</div>
+
+<iframe class="map" loading="lazy"
+src="https://maps.google.com/maps?q=HHXM%2B4JP%2C%20Rauza%2C%20Alampatti%2C%20Ghazipur%2C%20Uttar%20Pradesh%20233002&t=&z=15&ie=UTF8&iwloc=&output=embed"
+title="The Vijay Digital Library location">
+</iframe>
+</div>
+</section>
+
+<footer>
+<div>© 2027 The Vijay Digital Library. All Rights Reserved.</div>
+<div>Designed for focused learning.</div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+observer.unobserve(entry.target);
+}
+});
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
